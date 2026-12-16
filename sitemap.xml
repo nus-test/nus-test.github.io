@@ -8,8 +8,38 @@
   </url><url>
     <loc>https://nus-test.github.io/undergraduate-research/</loc>
   </url><url>
+    <loc>https://nus-test.github.io/publication-type/1/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://nus-test.github.io/authors/</loc>
-    <lastmod>2026-11-18T00:00:00+08:00</lastmod>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/post/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/author/manuel-rigger/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/post/26-12-13-sigmod-r3-schemascope/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/publication_types/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/publication/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/author/ruihan-zhang/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/publication/2027-sigmod-schemascope/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/author/yibo-dong/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/event/261118/</loc>
     <lastmod>2026-11-18T00:00:00+08:00</lastmod>
@@ -21,9 +51,6 @@
     <lastmod>2026-11-18T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/tags/</loc>
-    <lastmod>2026-11-18T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/</loc>
     <lastmod>2026-11-18T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/tag/weekly-talk/</loc>
@@ -59,19 +86,7 @@
     <loc>https://nus-test.github.io/publication/2027-sigmod-sql-equivalence-refutation/</loc>
     <lastmod>2026-09-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nus-test.github.io/post/</loc>
-    <lastmod>2026-09-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/author/manuel-rigger/</loc>
-    <lastmod>2026-09-13T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://nus-test.github.io/post/26-09-13-sigmod-r2-sql-equivalence-refutation/</loc>
-    <lastmod>2026-09-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication_types/</loc>
-    <lastmod>2026-09-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication/</loc>
     <lastmod>2026-09-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/event/260909/</loc>
@@ -79,9 +94,6 @@
   </url><url>
     <loc>https://nus-test.github.io/author/xianglin-yang/</loc>
     <lastmod>2026-09-09T15:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication-type/1/</loc>
-    <lastmod>2026-06-23T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/publication/2026-issta-metamorphic-coverage/</loc>
     <lastmod>2026-06-23T00:00:00+00:00</lastmod>
@@ -857,8 +869,6 @@
     <loc>https://nus-test.github.io/author/wong-kok-rui/</loc>
   </url><url>
     <loc>https://nus-test.github.io/author/yao-xuan-chua/</loc>
-  </url><url>
-    <loc>https://nus-test.github.io/author/yibo-dong/</loc>
   </url><url>
     <loc>https://nus-test.github.io/author/yu-chueh-lin/</loc>
   </url><url>

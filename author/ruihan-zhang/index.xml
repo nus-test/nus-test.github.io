@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ruihan Zhang | Trustworthy Engineering of Software Technologies (TEST) Lab</title>
+    <link>https://nus-test.github.io/author/ruihan-zhang/</link>
+      <atom:link href="https://nus-test.github.io/author/ruihan-zhang/index.xml" rel="self" type="application/rss+xml" />
+    <description>Ruihan Zhang</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://nus-test.github.io/media/logo_hu54a81beaedce3437486bda7d4bb96888_11488_300x300_fit_lanczos_3.png</url>
+      <title>Ruihan Zhang</title>
+      <link>https://nus-test.github.io/author/ruihan-zhang/</link>
+    </image>
+    
+    <item>
+      <title>SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification</title>
+      <link>https://nus-test.github.io/publication/2027-sigmod-schemascope/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-sigmod-schemascope/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

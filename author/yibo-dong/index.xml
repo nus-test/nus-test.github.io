@@ -5,12 +5,28 @@
     <link>https://nus-test.github.io/author/yibo-dong/</link>
       <atom:link href="https://nus-test.github.io/author/yibo-dong/index.xml" rel="self" type="application/rss+xml" />
     <description>Yibo DONG</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://nus-test.github.io/author/yibo-dong/avatar_hud250824a5245d383eb92103434e7e51e_99938_270x270_fill_q75_lanczos_center.jpg</url>
       <title>Yibo DONG</title>
       <link>https://nus-test.github.io/author/yibo-dong/</link>
     </image>
+    
+    <item>
+      <title>Our paper &#34;SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification&#34; was accepted at SIGMOD 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-13-sigmod-r3-schemascope/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-13-sigmod-r3-schemascope/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification</title>
+      <link>https://nus-test.github.io/publication/2027-sigmod-schemascope/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-sigmod-schemascope/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>
