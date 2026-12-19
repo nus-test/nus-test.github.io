@@ -21,7 +21,7 @@ publishDate: "2000-12-15T00:00:00Z"
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: Proceedings of the 49th International Conference on Software Engineering: Software Engineering Education and Training
+publication: "Proceedings of the 49th International Conference on Software Engineering: Software Engineering Education and Training"
 publication_short: In *ICSE-SEET 2027*
 
 abstract: ""
