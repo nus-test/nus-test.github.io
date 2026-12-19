@@ -5,12 +5,28 @@
     <link>https://nus-test.github.io/post/</link>
       <atom:link href="https://nus-test.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <description>Latest News</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://nus-test.github.io/media/logo_hu54a81beaedce3437486bda7d4bb96888_11488_300x300_fit_lanczos_3.png</url>
       <title>Latest News</title>
       <link>https://nus-test.github.io/post/</link>
     </image>
+    
+    <item>
+      <title>Our paper &#34;Teaching Software Engineering through a Conservation Citizen-Science Project&#34; was accepted at ICSE-SEET 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Our paper &#34;Scalable Fusion-based Fuzzing for Compilers and Interpreters&#34; was accepted at USENIX Security 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-15-usenix-security-fusion-fuzzing/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-15-usenix-security-fusion-fuzzing/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Our paper &#34;SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification&#34; was accepted at SIGMOD 2027.</title>

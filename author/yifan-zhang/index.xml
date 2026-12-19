@@ -5,12 +5,20 @@
     <link>https://nus-test.github.io/author/yifan-zhang/</link>
       <atom:link href="https://nus-test.github.io/author/yifan-zhang/index.xml" rel="self" type="application/rss+xml" />
     <description>Yifan Zhang</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Mar 2026 14:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://nus-test.github.io/media/logo_hu54a81beaedce3437486bda7d4bb96888_11488_300x300_fit_lanczos_3.png</url>
       <title>Yifan Zhang</title>
       <link>https://nus-test.github.io/author/yifan-zhang/</link>
     </image>
+    
+    <item>
+      <title>Teaching Software Engineering through a Conservation Citizen-Science Project</title>
+      <link>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Comparables XAI: Faithful Example-based AI Explanations with Counterfactual Trace Adjustments</title>

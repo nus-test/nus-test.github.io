@@ -5,7 +5,7 @@
     <link>https://nus-test.github.io/</link>
       <atom:link href="https://nus-test.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Trustworthy Engineering of Software Technologies (TEST) Lab</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://nus-test.github.io/media/logo_hu54a81beaedce3437486bda7d4bb96888_11488_300x300_fit_lanczos_3.png</url>
       <title>Trustworthy Engineering of Software Technologies (TEST) Lab</title>
@@ -8768,6 +8768,38 @@ document.addEventListener(&#39;DOMContentLoaded&#39;, function() {
 &lt;p&gt;&amp;ndash; Manuel RIGGER (&lt;a href=&#34;mailto:rigger@nus.edu.sg&#34;&gt;rigger@nus.edu.sg&lt;/a&gt;)&lt;/p&gt;
 &lt;p&gt;Last updated: 2026-08-15&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Our paper &#34;Teaching Software Engineering through a Conservation Citizen-Science Project&#34; was accepted at ICSE-SEET 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Teaching Software Engineering through a Conservation Citizen-Science Project</title>
+      <link>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Our paper &#34;Scalable Fusion-based Fuzzing for Compilers and Interpreters&#34; was accepted at USENIX Security 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-15-usenix-security-fusion-fuzzing/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-15-usenix-security-fusion-fuzzing/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalable Fusion-based Fuzzing for Compilers and Interpreters</title>
+      <link>https://nus-test.github.io/publication/2027-sec-fusion-fuzzing/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-sec-fusion-fuzzing/</guid>
+      <description></description>
     </item>
     
     <item>

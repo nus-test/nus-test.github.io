@@ -5,12 +5,28 @@
     <link>https://nus-test.github.io/author/ningke-li/</link>
       <atom:link href="https://nus-test.github.io/author/ningke-li/index.xml" rel="self" type="application/rss+xml" />
     <description>Ningke Li</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://nus-test.github.io/author/ningke-li/avatar_hu803b47911eda6f1242267d58e29dfa95_385898_270x270_fill_q75_lanczos_center.jpg</url>
       <title>Ningke Li</title>
       <link>https://nus-test.github.io/author/ningke-li/</link>
     </image>
+    
+    <item>
+      <title>Our paper &#34;Teaching Software Engineering through a Conservation Citizen-Science Project&#34; was accepted at ICSE-SEET 2027.</title>
+      <link>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Teaching Software Engineering through a Conservation Citizen-Science Project</title>
+      <link>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>
