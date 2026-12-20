@@ -8,6 +8,12 @@
   </url><url>
     <loc>https://nus-test.github.io/undergraduate-research/</loc>
   </url><url>
+    <loc>https://nus-test.github.io/publication-type/1/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/publication/2027-icse-proof-reuse/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://nus-test.github.io/authors/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
@@ -20,14 +26,20 @@
     <loc>https://nus-test.github.io/post/26-12-19-icse27-proof-reuse/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://nus-test.github.io/publication_types/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/publication/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://nus-test.github.io/author/ruihan-zhang/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://nus-test.github.io/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/author/yibo-dong/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication-type/1/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/author/andie-ang/</loc>
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
@@ -39,12 +51,6 @@
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/post/26-12-18-icse-seet-citizen-science/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication_types/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/publication/</loc>
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/publication/2027-icse-seet-citizen-science/</loc>
@@ -75,9 +81,6 @@
     <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/post/26-12-13-sigmod-r3-schemascope/</loc>
-    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nus-test.github.io/author/ruihan-zhang/</loc>
     <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://nus-test.github.io/publication/2027-sigmod-schemascope/</loc>
