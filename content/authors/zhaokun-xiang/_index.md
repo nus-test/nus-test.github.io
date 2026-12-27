@@ -14,7 +14,7 @@ organizations:
     url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: Zhaokun is a visiting scholar in TEST Lab. 
+bio: Zhaokun was a visiting scholar in TEST Lab. 
 
 interests:
 #- Programming Languages
@@ -38,7 +38,7 @@ social:
     link: "mailto:t0935500@u.nus.edu"
   - icon: github
     icon_pack: fab
-    link: https://github.com/SilvaXiang
+    link: https://github.com/TheoristCoder
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
@@ -49,13 +49,14 @@ social:
 email: ""
 
 # Highlight the author in author lists? (true/false)
-
+next_affiliation:
+  name: "OceanBase, Ant Group"
+  url: "https://en.oceanbase.com"
+  role: "Senior Software Engineer"
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   - Past Members (2026)
 ---
 
-Zhaokun was a master's student at [DBHammer Lab](https://dbhammer.github.io) at East China Normal University, focusing on database testing and benchmarking, query optimization,
-and intersection between DB and SE(DBMS Fuzzing and Verification, Query
-Oracle Generation).
+Zhaokun was a master's student at [DBHammer Lab](https://dbhammer.github.io) at East China Normal University. During his time at the TEST Lab, he worked on automated testing of join algorithms in database systems, which resulted in a paper accepted at SIGMOD 2026 and was subsequently selected for Best of SIGMOD 2026.
