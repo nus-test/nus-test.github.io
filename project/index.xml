@@ -22,6 +22,15 @@
     </item>
     
     <item>
+      <title>Fusion-Fuzz</title>
+      <link>https://nus-test.github.io/project/fusionfuzz/</link>
+      <pubDate>Wed, 13 May 2026 20:56:56 +0800</pubDate>
+      <guid>https://nus-test.github.io/project/fusionfuzz/</guid>
+      <description>&lt;p&gt;Fusion-Fuzz is an automated testing tool that finds bugs in compilers and interpreters by fusing existing programs. It supports 28 targets, including Clang, GCC, PHP, CPython, and XLA. We have reported nearly 500 &lt;a href=&#34;https://fusion-fuzz.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;bugs found by Fusion-Fuzz&lt;/a&gt;, and developers have confirmed or fixed more than 400 of them.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>SQLFlex</title>
       <link>https://nus-test.github.io/project/sqlflex/</link>
       <pubDate>Tue, 10 Mar 2026 00:00:00 +0800</pubDate>
